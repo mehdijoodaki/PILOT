@@ -1,0 +1,2 @@
+,source,native,name,p_value,significant,description,term_size,query_size,intersection_size,effective_domain_size,precision,recall,query,parents,intersections,evidences
+0,GO:MF,GO:0015264,methylammonium channel activity,0.049963483830939355,True,"""Enables the energy-independent facilitated diffusion of methylammonium through a transmembrane aqueous pore or channel. Methylammonium is CH3NH2."" [GOC:mtg_transport, GOC:pr]",1,7,1,20246,0.14285714285714285,1.0,query_1,"['GO:0015200', 'GO:0015267']",['AQP8'],[['IDA']]

@@ -1,0 +1,2 @@
+,Gene ID,Expression pattern,Slope,Fitted function,Intercept,Treat,adjusted P-value,R-squared,mod_rsquared_adj,proportion,mean
+10,glom_tuft_shape_solidity,quadratic down,-8.859013398524096e-05,quadratic,0.9013420034848824,-1.3951202202400143e-07,1.6990924593458228e-246,-0.005925474051567958,0.4970372629742209,0.0,0.8662669748627565
